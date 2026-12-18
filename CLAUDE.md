@@ -1,0 +1,4 @@
+- Never commit `.env`; it holds secrets and must stay out of version control.
+- Put API keys for model providers in `.env`, not in notebooks or code.
+- Log inputs and outputs for new agent code so they can be used for later training.
+- 모든 설명은 한글로 해 줘
